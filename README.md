@@ -6,7 +6,7 @@
 
 - 前端：React + Vite
 - 后端：Node.js + Express + Multer
-- AI：OpenAI Chat Completions API（可配置模型，也可关闭）
+- AI：DeepSeek API / 火山方舟（OpenAI 兼容 API，可配置模型，也可关闭）
 
 ## 快速开始
 
